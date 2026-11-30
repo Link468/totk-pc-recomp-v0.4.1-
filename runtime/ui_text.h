@@ -316,6 +316,18 @@ typedef enum {
     UI_LW_LEFT_SEC, UI_LW_LEFT_MIN, UI_LW_LEFT_FEW, UI_LW_ALSO, UI_LW_GAME_SEC, UI_LW_GAME_MIN, UI_LW_GAME_SOON,
     UI_LW_ELAPSED, UI_LW_DETAILS, UI_LW_HIDE, UI_LW_COPY, UI_LW_COPIED, UI_LW_CLOSE, UI_LW_THOUSANDS,
     UI_MENU_LAST_ID = UI_LW_THOUSANDS,
+    UI_MENU_RT_AO, UI_MENU_RT_AO_DESC,   // ray-traced ambient occlusion (vk_rt.c)
+    UI_MENU_RT_SHADOWS, UI_MENU_RT_SHADOWS_DESC,   // ray-traced sun shadows (vk_rt.c, gfx_shader.c patch_rt_shadow)
+    UI_MENU_RT_GROUP, UI_MENU_WINDOW_GROUP,   // group headings: ray tracing (top of the Screen tab), the window rows
+    UI_MENU_RT_AO_STRENGTH, UI_MENU_RT_AO_STRENGTH_DESC, UI_MENU_RT_SHADOW_STRENGTH, UI_MENU_RT_SHADOW_STRENGTH_DESC,
+    UI_MENU_RT_GI, UI_MENU_RT_GI_DESC, UI_MENU_RT_GI_STRENGTH, UI_MENU_RT_GI_STRENGTH_DESC,
+    UI_MENU_RT_REFL, UI_MENU_RT_REFL_DESC, UI_MENU_RT_TONE, UI_MENU_RT_TONE_DESC,   // the GI's reflections and night tone
+    UI_MENU_RT_SHADOW_ONLY, UI_MENU_RT_SHADOW_ONLY_DESC,   // no game shadow map where traced
+    UI_MENU_RT_MAT, UI_MENU_RT_MAT_DESC,   // materials for ray hits
+    UI_MENU_RT_QUALITY, UI_MENU_RT_QUALITY_DESC, UI_MENU_RT_Q_LOW, UI_MENU_RT_Q_MEDIUM, UI_MENU_RT_Q_HIGH, UI_MENU_RT_Q_ULTRA,
+    UI_MENU_RT_LIGHTS, UI_MENU_RT_LIGHTS_DESC,   // ray-traced shadows of the game's local lights
+    UI_MENU_OV_RT_BUILD, UI_MENU_OV_RT_TRACE,   // the full overlay's ray tracing GPU times (vk_rt_overlay)
+    UI_MENU_LAST_ID = UI_MENU_OV_RT_TRACE,
     UI_TEXT_COUNT
 } UiTextId;
 
